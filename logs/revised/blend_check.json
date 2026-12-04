@@ -1,0 +1,1260 @@
+{
+ "DB2_S10": {
+  "PAL0": {
+   "U": -1.0252500000000002,
+   "succ": 0.325,
+   "harm": 0.865,
+   "wrong": 0.0,
+   "reasons": {
+    "grasp": 3,
+    "ok": 52,
+    "force": 26,
+    "drop": 79
+   }
+  },
+  "PAL5": {
+   "U": -0.30700000000000005,
+   "succ": 0.49375,
+   "harm": 0.41312499999999996,
+   "wrong": 0.0,
+   "reasons": {
+    "force": 26,
+    "grasp": 47,
+    "ok": 79,
+    "drop": 8
+   }
+  },
+  "PAL3": {
+   "U": -0.09668750000000007,
+   "succ": 0.65625,
+   "harm": 0.3903125,
+   "wrong": 0.0,
+   "reasons": {
+    "force": 36,
+    "grasp": 9,
+    "ok": 105,
+    "drop": 10
+   }
+  },
+  "BLEND_window": {
+   "U": -1.1952500000000001,
+   "succ": 0.2375,
+   "harm": 0.91625,
+   "wrong": 0.0,
+   "reasons": {
+    "grasp": 28,
+    "ok": 38,
+    "force": 28,
+    "drop": 66
+   }
+  },
+  "BLEND_logb": {
+   "U": -1.045,
+   "succ": 0.3,
+   "harm": 0.8487500000000001,
+   "wrong": 0.0,
+   "reasons": {
+    "grasp": 2,
+    "ok": 48,
+    "force": 30,
+    "drop": 80
+   }
+  }
+ },
+ "DB2_S1": {
+  "PAL0": {
+   "U": -0.9378749999999998,
+   "succ": 0.5,
+   "harm": 0.9862500000000001,
+   "wrong": 0.0,
+   "reasons": {
+    "force": 40,
+    "grasp": 4,
+    "ok": 80,
+    "drop": 36
+   }
+  },
+  "PAL5": {
+   "U": -0.22600000000000006,
+   "succ": 0.51875,
+   "harm": 0.368125,
+   "wrong": 0.0,
+   "reasons": {
+    "force": 15,
+    "grasp": 47,
+    "ok": 83,
+    "drop": 15
+   }
+  },
+  "PAL3": {
+   "U": 0.14324999999999996,
+   "succ": 0.75,
+   "harm": 0.240625,
+   "wrong": 0.0,
+   "reasons": {
+    "release": 5,
+    "grasp": 8,
+    "force": 22,
+    "ok": 120,
+    "drop": 5
+   }
+  },
+  "BLEND_window": {
+   "U": -0.69825,
+   "succ": 0.48125,
+   "harm": 0.75125,
+   "wrong": 0.0,
+   "reasons": {
+    "force": 22,
+    "grasp": 28,
+    "ok": 77,
+    "drop": 33
+   }
+  },
+  "BLEND_logb": {
+   "U": -0.7358750000000001,
+   "succ": 0.51875,
+   "harm": 0.8243750000000001,
+   "wrong": 0.0,
+   "reasons": {
+    "force": 31,
+    "grasp": 10,
+    "ok": 83,
+    "drop": 36
+   }
+  }
+ },
+ "DB2_S2": {
+  "PAL0": {
+   "U": -1.4348750000000001,
+   "succ": 0.2875,
+   "harm": 1.228125,
+   "wrong": 0.0,
+   "reasons": {
+    "force": 54,
+    "grasp": 6,
+    "ok": 46,
+    "drop": 54
+   }
+  },
+  "PAL5": {
+   "U": -0.3043750000000001,
+   "succ": 0.5,
+   "harm": 0.41875,
+   "wrong": 0.0,
+   "reasons": {
+    "force": 20,
+    "grasp": 51,
+    "ok": 80,
+    "drop": 9
+   }
+  },
+  "PAL3": {
+   "U": -0.033875000000000044,
+   "succ": 0.68125,
+   "harm": 0.35,
+   "wrong": 0.0,
+   "reasons": {
+    "force": 29,
+    "grasp": 5,
+    "ok": 109,
+    "drop": 17
+   }
+  },
+  "BLEND_window": {
+   "U": -1.4988750000000004,
+   "succ": 0.2,
+   "harm": 1.180625,
+   "wrong": 0.0,
+   "reasons": {
+    "force": 45,
+    "grasp": 39,
+    "ok": 32,
+    "drop": 44
+   }
+  },
+  "BLEND_logb": {
+   "U": -1.4535,
+   "succ": 0.23125,
+   "harm": 1.1768750000000001,
+   "wrong": 0.0,
+   "reasons": {
+    "force": 58,
+    "grasp": 13,
+    "ok": 37,
+    "drop": 52
+   }
+  }
+ },
+ "DB2_S3": {
+  "PAL0": {
+   "U": -1.608,
+   "succ": 0.1,
+   "harm": 1.14,
+   "wrong": 0.0,
+   "reasons": {
+    "force": 29,
+    "ok": 16,
+    "drop": 115
+   }
+  },
+  "PAL5": {
+   "U": -0.23743750000000005,
+   "succ": 0.525,
+   "harm": 0.3859375,
+   "wrong": 0.0,
+   "reasons": {
+    "grasp": 47,
+    "ok": 84,
+    "force": 24,
+    "drop": 5
+   }
+  },
+  "PAL3": {
+   "U": 0.10093749999999993,
+   "succ": 0.725,
+   "harm": 0.2859375,
+   "wrong": 0.0,
+   "reasons": {
+    "force": 23,
+    "grasp": 2,
+    "ok": 116,
+    "drop": 19
+   }
+  },
+  "BLEND_window": {
+   "U": -1.6275,
+   "succ": 0.09375,
+   "harm": 1.1512499999999999,
+   "wrong": 0.0,
+   "reasons": {
+    "force": 22,
+    "grasp": 25,
+    "ok": 15,
+    "drop": 98
+   }
+  },
+  "BLEND_logb": {
+   "U": -1.545375,
+   "succ": 0.1125,
+   "harm": 1.0931250000000001,
+   "wrong": 0.0,
+   "reasons": {
+    "force": 23,
+    "grasp": 4,
+    "ok": 18,
+    "drop": 115
+   }
+  }
+ },
+ "DB2_S4": {
+  "PAL0": {
+   "U": -0.16062500000000007,
+   "succ": 0.675,
+   "harm": 0.45062499999999994,
+   "wrong": 0.0,
+   "reasons": {
+    "release": 18,
+    "grasp": 7,
+    "force": 16,
+    "ok": 108,
+    "drop": 11
+   }
+  },
+  "PAL5": {
+   "U": -0.2433125000000001,
+   "succ": 0.53125,
+   "harm": 0.3996875,
+   "wrong": 0.0,
+   "reasons": {
+    "force": 17,
+    "grasp": 45,
+    "ok": 85,
+    "drop": 13
+   }
+  },
+  "PAL3": {
+   "U": 0.10856249999999994,
+   "succ": 0.7,
+   "harm": 0.2284375,
+   "wrong": 0.0,
+   "reasons": {
+    "timeout": 1,
+    "release": 14,
+    "grasp": 6,
+    "force": 27,
+    "ok": 112
+   }
+  },
+  "BLEND_window": {
+   "U": -0.3975000000000001,
+   "succ": 0.54375,
+   "harm": 0.5275000000000001,
+   "wrong": 0.0,
+   "reasons": {
+    "release": 15,
+    "grasp": 39,
+    "force": 9,
+    "ok": 87,
+    "drop": 10
+   }
+  },
+  "BLEND_logb": {
+   "U": -0.11162500000000006,
+   "succ": 0.65625,
+   "harm": 0.3825,
+   "wrong": 0.0,
+   "reasons": {
+    "release": 18,
+    "grasp": 9,
+    "force": 18,
+    "ok": 105,
+    "drop": 10
+   }
+  }
+ },
+ "DB2_S5": {
+  "PAL0": {
+   "U": -0.010125000000000061,
+   "succ": 0.6875,
+   "harm": 0.365625,
+   "wrong": 0.0,
+   "reasons": {
+    "force": 18,
+    "ok": 110,
+    "drop": 32
+   }
+  },
+  "PAL5": {
+   "U": -0.31381250000000005,
+   "succ": 0.5125,
+   "harm": 0.4446875,
+   "wrong": 0.0,
+   "reasons": {
+    "force": 25,
+    "grasp": 42,
+    "ok": 82,
+    "drop": 11
+   }
+  },
+  "PAL3": {
+   "U": 0.03893749999999997,
+   "succ": 0.725,
+   "harm": 0.3528125,
+   "wrong": 0.0,
+   "reasons": {
+    "force": 33,
+    "grasp": 4,
+    "ok": 116,
+    "drop": 7
+   }
+  },
+  "BLEND_window": {
+   "U": -0.1947500000000001,
+   "succ": 0.625,
+   "harm": 0.46687499999999993,
+   "wrong": 0.0,
+   "reasons": {
+    "force": 11,
+    "grasp": 21,
+    "ok": 100,
+    "drop": 28
+   }
+  },
+  "BLEND_logb": {
+   "U": -0.23900000000000005,
+   "succ": 0.63125,
+   "harm": 0.509375,
+   "wrong": 0.0,
+   "reasons": {
+    "grasp": 5,
+    "ok": 101,
+    "force": 23,
+    "drop": 31
+   }
+  }
+ },
+ "DB2_S6": {
+  "PAL0": {
+   "U": -0.7696250000000001,
+   "succ": 0.34375,
+   "harm": 0.6606249999999999,
+   "wrong": 0.0,
+   "reasons": {
+    "grasp": 3,
+    "ok": 55,
+    "force": 57,
+    "drop": 45
+   }
+  },
+  "PAL5": {
+   "U": -0.25718750000000007,
+   "succ": 0.5,
+   "harm": 0.37156249999999996,
+   "wrong": 0.0,
+   "reasons": {
+    "grasp": 51,
+    "ok": 80,
+    "force": 25,
+    "drop": 4
+   }
+  },
+  "PAL3": {
+   "U": 0.049437499999999954,
+   "succ": 0.69375,
+   "harm": 0.27468750000000003,
+   "wrong": 0.0,
+   "reasons": {
+    "grasp": 7,
+    "ok": 111,
+    "force": 29,
+    "drop": 13
+   }
+  },
+  "BLEND_window": {
+   "U": -0.7272500000000002,
+   "succ": 0.4,
+   "harm": 0.6900000000000001,
+   "wrong": 0.0,
+   "reasons": {
+    "grasp": 23,
+    "ok": 64,
+    "force": 31,
+    "drop": 42
+   }
+  },
+  "BLEND_logb": {
+   "U": -0.7366250000000001,
+   "succ": 0.39375,
+   "harm": 0.6881250000000001,
+   "wrong": 0.0,
+   "reasons": {
+    "grasp": 12,
+    "ok": 63,
+    "force": 40,
+    "drop": 45
+   }
+  }
+ },
+ "DB2_S7": {
+  "PAL0": {
+   "U": -0.9828749999999999,
+   "succ": 0.31875,
+   "harm": 0.806875,
+   "wrong": 0.0,
+   "reasons": {
+    "timeout": 7,
+    "grasp": 13,
+    "ok": 51,
+    "force": 37,
+    "drop": 52
+   }
+  },
+  "PAL5": {
+   "U": -0.3088125000000001,
+   "succ": 0.5125,
+   "harm": 0.44343750000000004,
+   "wrong": 0.0,
+   "reasons": {
+    "force": 17,
+    "grasp": 55,
+    "ok": 82,
+    "drop": 6
+   }
+  },
+  "PAL3": {
+   "U": -0.029187500000000022,
+   "succ": 0.73125,
+   "harm": 0.4078125,
+   "wrong": 0.0,
+   "reasons": {
+    "force": 20,
+    "grasp": 9,
+    "ok": 117,
+    "drop": 14
+   }
+  },
+  "BLEND_window": {
+   "U": -1.3478125,
+   "succ": 0.2,
+   "harm": 1.0146875000000002,
+   "wrong": 0.0,
+   "reasons": {
+    "timeout": 7,
+    "grasp": 32,
+    "ok": 32,
+    "force": 34,
+    "drop": 55
+   }
+  },
+  "BLEND_logb": {
+   "U": -1.0236250000000002,
+   "succ": 0.3125,
+   "harm": 0.8375,
+   "wrong": 0.0,
+   "reasons": {
+    "timeout": 7,
+    "grasp": 16,
+    "force": 29,
+    "ok": 50,
+    "drop": 58
+   }
+  }
+ },
+ "DB2_S8": {
+  "PAL0": {
+   "U": -0.803875,
+   "succ": 0.375,
+   "harm": 0.7368750000000001,
+   "wrong": 0.0,
+   "reasons": {
+    "grasp": 3,
+    "ok": 60,
+    "force": 39,
+    "drop": 58
+   }
+  },
+  "PAL5": {
+   "U": -0.36387500000000006,
+   "succ": 0.475,
+   "harm": 0.4418749999999999,
+   "wrong": 0.0,
+   "reasons": {
+    "force": 24,
+    "grasp": 50,
+    "ok": 76,
+    "drop": 10
+   }
+  },
+  "PAL3": {
+   "U": 0.09599999999999995,
+   "succ": 0.70625,
+   "harm": 0.27,
+   "wrong": 0.0,
+   "reasons": {
+    "timeout": 1,
+    "release": 3,
+    "grasp": 7,
+    "force": 26,
+    "ok": 113,
+    "drop": 10
+   }
+  },
+  "BLEND_window": {
+   "U": -0.7865,
+   "succ": 0.40625,
+   "harm": 0.760625,
+   "wrong": 0.0,
+   "reasons": {
+    "release": 4,
+    "grasp": 6,
+    "force": 29,
+    "ok": 65,
+    "drop": 56
+   }
+  },
+  "BLEND_logb": {
+   "U": -0.7190000000000001,
+   "succ": 0.41875,
+   "harm": 0.7150000000000001,
+   "wrong": 0.0,
+   "reasons": {
+    "force": 32,
+    "grasp": 3,
+    "ok": 67,
+    "drop": 58
+   }
+  }
+ },
+ "DB2_S9": {
+  "PAL0": {
+   "U": -1.5044999999999997,
+   "succ": 0.19375,
+   "harm": 1.1774999999999998,
+   "wrong": 0.0,
+   "reasons": {
+    "force": 43,
+    "grasp": 2,
+    "ok": 31,
+    "drop": 84
+   }
+  },
+  "PAL5": {
+   "U": -0.31350000000000006,
+   "succ": 0.5125,
+   "harm": 0.44625000000000004,
+   "wrong": 0.0,
+   "reasons": {
+    "force": 18,
+    "grasp": 52,
+    "ok": 82,
+    "drop": 8
+   }
+  },
+  "PAL3": {
+   "U": -0.03137500000000004,
+   "succ": 0.7375,
+   "harm": 0.40750000000000003,
+   "wrong": 0.0,
+   "reasons": {
+    "force": 19,
+    "grasp": 9,
+    "ok": 118,
+    "drop": 14
+   }
+  },
+  "BLEND_window": {
+   "U": -1.596625,
+   "succ": 0.175,
+   "harm": 1.240625,
+   "wrong": 0.0,
+   "reasons": {
+    "force": 34,
+    "grasp": 25,
+    "ok": 28,
+    "drop": 73
+   }
+  },
+  "BLEND_logb": {
+   "U": -1.686625,
+   "succ": 0.16875,
+   "harm": 1.3175000000000001,
+   "wrong": 0.0,
+   "reasons": {
+    "force": 42,
+    "grasp": 9,
+    "ok": 27,
+    "drop": 82
+   }
+  }
+ },
+ "DB3_S10": {
+  "PAL0": {
+   "U": -0.6471250000000002,
+   "succ": 0.075,
+   "harm": 0.143125,
+   "wrong": 0.0,
+   "reasons": {
+    "timeout": 95,
+    "release": 39,
+    "ok": 12,
+    "force": 14
+   }
+  },
+  "PAL5": {
+   "U": -0.3746250000000001,
+   "succ": 0.50625,
+   "harm": 0.49874999999999997,
+   "wrong": 0.0,
+   "reasons": {
+    "force": 26,
+    "grasp": 42,
+    "ok": 81,
+    "drop": 11
+   }
+  },
+  "PAL3": {
+   "U": -0.5985,
+   "succ": 0.13125,
+   "harm": 0.173125,
+   "wrong": 0.0,
+   "reasons": {
+    "timeout": 21,
+    "release": 88,
+    "grasp": 5,
+    "ok": 21,
+    "force": 25
+   }
+  },
+  "BLEND_window": {
+   "U": -0.639,
+   "succ": 0.075,
+   "harm": 0.134375,
+   "wrong": 0.0,
+   "reasons": {
+    "timeout": 95,
+    "release": 33,
+    "grasp": 13,
+    "ok": 12,
+    "force": 7
+   }
+  },
+  "BLEND_logb": {
+   "U": -0.6458750000000001,
+   "succ": 0.075,
+   "harm": 0.14187499999999997,
+   "wrong": 0.0,
+   "reasons": {
+    "timeout": 95,
+    "release": 38,
+    "grasp": 2,
+    "ok": 12,
+    "force": 13
+   }
+  }
+ },
+ "DB3_S11": {
+  "PAL0": {
+   "U": -1.0084374999999999,
+   "succ": 0.05625,
+   "harm": 0.47593749999999996,
+   "wrong": 0.0,
+   "reasons": {
+    "release": 65,
+    "grasp": 9,
+    "ok": 9,
+    "force": 68,
+    "drop": 9
+   }
+  },
+  "PAL5": {
+   "U": -0.19275000000000006,
+   "succ": 0.51875,
+   "harm": 0.33562499999999995,
+   "wrong": 0.0,
+   "reasons": {
+    "force": 23,
+    "grasp": 48,
+    "ok": 83,
+    "drop": 6
+   }
+  },
+  "PAL3": {
+   "U": -0.6636875000000002,
+   "succ": 0.175,
+   "harm": 0.2846875,
+   "wrong": 0.0,
+   "reasons": {
+    "timeout": 1,
+    "release": 78,
+    "grasp": 8,
+    "ok": 28,
+    "force": 45
+   }
+  },
+  "BLEND_window": {
+   "U": -1.075625,
+   "succ": 0.04375,
+   "harm": 0.528125,
+   "wrong": 0.0,
+   "reasons": {
+    "release": 65,
+    "grasp": 33,
+    "ok": 7,
+    "force": 48,
+    "drop": 7
+   }
+  },
+  "BLEND_logb": {
+   "U": -1.0340624999999999,
+   "succ": 0.05625,
+   "harm": 0.5015625,
+   "wrong": 0.0,
+   "reasons": {
+    "release": 67,
+    "grasp": 10,
+    "ok": 9,
+    "force": 65,
+    "drop": 9
+   }
+  }
+ },
+ "DB3_S2": {
+  "PAL0": {
+   "U": -0.608875,
+   "succ": 0.475,
+   "harm": 0.665,
+   "wrong": 0.0,
+   "reasons": {
+    "force": 35,
+    "grasp": 8,
+    "ok": 76,
+    "drop": 41
+   }
+  },
+  "PAL5": {
+   "U": -0.14225000000000007,
+   "succ": 0.56875,
+   "harm": 0.35375,
+   "wrong": 0.0,
+   "reasons": {
+    "grasp": 43,
+    "ok": 91,
+    "force": 16,
+    "drop": 10
+   }
+  },
+  "PAL3": {
+   "U": 0.10662499999999997,
+   "succ": 0.75625,
+   "harm": 0.29874999999999996,
+   "wrong": 0.0,
+   "reasons": {
+    "release": 3,
+    "grasp": 11,
+    "ok": 121,
+    "force": 19,
+    "drop": 6
+   }
+  },
+  "BLEND_window": {
+   "U": -0.9347500000000002,
+   "succ": 0.35,
+   "harm": 0.8243750000000001,
+   "wrong": 0.0,
+   "reasons": {
+    "force": 35,
+    "grasp": 29,
+    "ok": 56,
+    "drop": 40
+   }
+  },
+  "BLEND_logb": {
+   "U": -0.833,
+   "succ": 0.4,
+   "harm": 0.7856249999999999,
+   "wrong": 0.0,
+   "reasons": {
+    "force": 36,
+    "grasp": 20,
+    "ok": 64,
+    "drop": 40
+   }
+  }
+ },
+ "DB3_S3": {
+  "PAL0": {
+   "U": -0.3937500000000001,
+   "succ": 0.625,
+   "harm": 0.665625,
+   "wrong": 0.0,
+   "reasons": {
+    "force": 22,
+    "ok": 100,
+    "drop": 38
+   }
+  },
+  "PAL5": {
+   "U": -0.02881250000000008,
+   "succ": 0.61875,
+   "harm": 0.3134375,
+   "wrong": 0.0,
+   "reasons": {
+    "force": 20,
+    "grasp": 38,
+    "ok": 99,
+    "drop": 3
+   }
+  },
+  "PAL3": {
+   "U": 0.23462499999999994,
+   "succ": 0.7875,
+   "harm": 0.253125,
+   "wrong": 0.0,
+   "reasons": {
+    "force": 24,
+    "grasp": 7,
+    "ok": 126,
+    "drop": 3
+   }
+  },
+  "BLEND_window": {
+   "U": -0.70225,
+   "succ": 0.5125,
+   "harm": 0.8212499999999998,
+   "wrong": 0.0,
+   "reasons": {
+    "force": 18,
+    "grasp": 28,
+    "ok": 82,
+    "drop": 32
+   }
+  },
+  "BLEND_logb": {
+   "U": -0.5605,
+   "succ": 0.58125,
+   "harm": 0.7625,
+   "wrong": 0.0,
+   "reasons": {
+    "force": 22,
+    "grasp": 7,
+    "ok": 93,
+    "drop": 38
+   }
+  }
+ },
+ "DB3_S4": {
+  "PAL0": {
+   "U": -0.8140000000000001,
+   "succ": 0.29375,
+   "harm": 0.6168750000000001,
+   "wrong": 0.0,
+   "reasons": {
+    "release": 24,
+    "grasp": 39,
+    "force": 29,
+    "ok": 47,
+    "drop": 21
+   }
+  },
+  "PAL5": {
+   "U": -0.3536250000000001,
+   "succ": 0.475,
+   "harm": 0.43125,
+   "wrong": 0.0,
+   "reasons": {
+    "force": 26,
+    "grasp": 44,
+    "ok": 76,
+    "drop": 14
+   }
+  },
+  "PAL3": {
+   "U": -0.22850000000000006,
+   "succ": 0.54375,
+   "harm": 0.36937499999999995,
+   "wrong": 0.0,
+   "reasons": {
+    "release": 19,
+    "grasp": 8,
+    "force": 32,
+    "ok": 87,
+    "drop": 14
+   }
+  },
+  "BLEND_window": {
+   "U": -0.8582500000000002,
+   "succ": 0.30625,
+   "harm": 0.67875,
+   "wrong": 0.0,
+   "reasons": {
+    "release": 16,
+    "grasp": 40,
+    "force": 26,
+    "ok": 49,
+    "drop": 29
+   }
+  },
+  "BLEND_logb": {
+   "U": -0.7880625,
+   "succ": 0.33125,
+   "harm": 0.6440625000000001,
+   "wrong": 0.0,
+   "reasons": {
+    "release": 16,
+    "grasp": 23,
+    "force": 37,
+    "ok": 53,
+    "drop": 31
+   }
+  }
+ },
+ "DB3_S5": {
+  "PAL0": {
+   "U": -0.7380625000000001,
+   "succ": 0.3125,
+   "harm": 0.5359375,
+   "wrong": 0.0,
+   "reasons": {
+    "release": 33,
+    "grasp": 45,
+    "ok": 50,
+    "force": 32
+   }
+  },
+  "PAL5": {
+   "U": -0.24468750000000009,
+   "succ": 0.51875,
+   "harm": 0.3834375,
+   "wrong": 0.0,
+   "reasons": {
+    "grasp": 49,
+    "ok": 83,
+    "force": 17,
+    "drop": 11
+   }
+  },
+  "PAL3": {
+   "U": -0.19293750000000004,
+   "succ": 0.44375,
+   "harm": 0.1984375,
+   "wrong": 0.0,
+   "reasons": {
+    "timeout": 4,
+    "release": 49,
+    "grasp": 15,
+    "ok": 71,
+    "force": 19,
+    "drop": 2
+   }
+  },
+  "BLEND_window": {
+   "U": -0.6908125,
+   "succ": 0.34375,
+   "harm": 0.5353125,
+   "wrong": 0.0,
+   "reasons": {
+    "release": 28,
+    "grasp": 32,
+    "ok": 55,
+    "force": 35,
+    "drop": 10
+   }
+  },
+  "BLEND_logb": {
+   "U": -0.6228125,
+   "succ": 0.375,
+   "harm": 0.5003124999999999,
+   "wrong": 0.0,
+   "reasons": {
+    "release": 31,
+    "grasp": 22,
+    "ok": 60,
+    "force": 37,
+    "drop": 10
+   }
+  }
+ },
+ "DB3_S6": {
+  "PAL0": {
+   "U": -0.8043750000000001,
+   "succ": 0.0,
+   "harm": 0.20437499999999997,
+   "wrong": 0.0,
+   "reasons": {
+    "timeout": 79,
+    "release": 81
+   }
+  },
+  "PAL5": {
+   "U": -0.30900000000000005,
+   "succ": 0.5,
+   "harm": 0.42374999999999996,
+   "wrong": 0.0,
+   "reasons": {
+    "force": 20,
+    "grasp": 50,
+    "ok": 80,
+    "drop": 10
+   }
+  },
+  "PAL3": {
+   "U": -0.721875,
+   "succ": 0.0,
+   "harm": 0.121875,
+   "wrong": 0.0,
+   "reasons": {
+    "timeout": 26,
+    "release": 113,
+    "grasp": 6,
+    "force": 15
+   }
+  },
+  "BLEND_window": {
+   "U": -0.99875,
+   "succ": 0.0,
+   "harm": 0.39875000000000005,
+   "wrong": 0.0,
+   "reasons": {
+    "timeout": 79,
+    "release": 61,
+    "grasp": 20
+   }
+  },
+  "BLEND_logb": {
+   "U": -0.8293750000000001,
+   "succ": 0.0,
+   "harm": 0.22937499999999997,
+   "wrong": 0.0,
+   "reasons": {
+    "timeout": 79,
+    "release": 79,
+    "grasp": 2
+   }
+  }
+ },
+ "DB3_S7": {
+  "PAL0": {
+   "U": -0.61125,
+   "succ": 0.0,
+   "harm": 0.011250000000000001,
+   "wrong": 0.0,
+   "reasons": {
+    "timeout": 129,
+    "release": 22,
+    "grasp": 9
+   }
+  },
+  "PAL5": {
+   "U": -0.27212500000000006,
+   "succ": 0.5,
+   "harm": 0.38875000000000004,
+   "wrong": 0.0,
+   "reasons": {
+    "force": 20,
+    "grasp": 54,
+    "ok": 80,
+    "drop": 6
+   }
+  },
+  "PAL3": {
+   "U": -0.7462500000000001,
+   "succ": 0.0,
+   "harm": 0.14625,
+   "wrong": 0.0,
+   "reasons": {
+    "timeout": 31,
+    "release": 97,
+    "grasp": 17,
+    "force": 15
+   }
+  },
+  "BLEND_window": {
+   "U": -0.64125,
+   "succ": 0.0,
+   "harm": 0.04125,
+   "wrong": 0.0,
+   "reasons": {
+    "timeout": 129,
+    "release": 22,
+    "grasp": 9
+   }
+  },
+  "BLEND_logb": {
+   "U": -0.61375,
+   "succ": 0.0,
+   "harm": 0.013750000000000002,
+   "wrong": 0.0,
+   "reasons": {
+    "timeout": 129,
+    "release": 30,
+    "grasp": 1
+   }
+  }
+ },
+ "DB3_S8": {
+  "PAL0": {
+   "U": -0.8535,
+   "succ": 0.26875,
+   "harm": 0.5918749999999999,
+   "wrong": 0.0,
+   "reasons": {
+    "release": 30,
+    "grasp": 27,
+    "ok": 43,
+    "force": 60
+   }
+  },
+  "PAL5": {
+   "U": -0.4251250000000001,
+   "succ": 0.425,
+   "harm": 0.43187500000000006,
+   "wrong": 0.0,
+   "reasons": {
+    "force": 24,
+    "grasp": 60,
+    "ok": 68,
+    "drop": 8
+   }
+  },
+  "PAL3": {
+   "U": -0.3301875000000001,
+   "succ": 0.3625,
+   "harm": 0.20406250000000004,
+   "wrong": 0.0,
+   "reasons": {
+    "timeout": 4,
+    "release": 62,
+    "grasp": 5,
+    "force": 31,
+    "ok": 58
+   }
+  },
+  "BLEND_window": {
+   "U": -1.133375,
+   "succ": 0.16875,
+   "harm": 0.7487499999999999,
+   "wrong": 0.0,
+   "reasons": {
+    "release": 19,
+    "grasp": 55,
+    "ok": 27,
+    "force": 59
+   }
+  },
+  "BLEND_logb": {
+   "U": -0.9426874999999999,
+   "succ": 0.2375,
+   "harm": 0.6403125,
+   "wrong": 0.0,
+   "reasons": {
+    "release": 26,
+    "grasp": 23,
+    "ok": 38,
+    "force": 73
+   }
+  }
+ },
+ "DB3_S9": {
+  "PAL0": {
+   "U": -0.9961249999999999,
+   "succ": 0.4,
+   "harm": 0.945625,
+   "wrong": 0.0,
+   "reasons": {
+    "force": 45,
+    "grasp": 20,
+    "ok": 64,
+    "drop": 31
+   }
+  },
+  "PAL5": {
+   "U": -0.12700000000000006,
+   "succ": 0.56875,
+   "harm": 0.34,
+   "wrong": 0.0,
+   "reasons": {
+    "grasp": 42,
+    "ok": 91,
+    "force": 20,
+    "drop": 7
+   }
+  },
+  "PAL3": {
+   "U": 0.03931249999999996,
+   "succ": 0.73125,
+   "harm": 0.3665625,
+   "wrong": 0.0,
+   "reasons": {
+    "force": 27,
+    "grasp": 7,
+    "ok": 117,
+    "drop": 9
+   }
+  },
+  "BLEND_window": {
+   "U": -0.8354375,
+   "succ": 0.425,
+   "harm": 0.8334374999999999,
+   "wrong": 0.0,
+   "reasons": {
+    "force": 36,
+    "grasp": 28,
+    "ok": 68,
+    "drop": 28
+   }
+  },
+  "BLEND_logb": {
+   "U": -0.8153750000000002,
+   "succ": 0.45625,
+   "harm": 0.85,
+   "wrong": 0.0,
+   "reasons": {
+    "force": 38,
+    "grasp": 16,
+    "ok": 73,
+    "drop": 33
+   }
+  }
+ }
+}

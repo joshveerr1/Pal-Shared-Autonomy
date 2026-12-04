@@ -1,0 +1,14 @@
+{
+ "DB2": {
+  "ctp_no_release": 0.28738125000000003,
+  "ctp_no_release_pos": 10,
+  "pal3_vs_user_no_release": 0.96225,
+  "pal5_vs_user_no_release": 0.6227312500000001
+ },
+ "DB3": {
+  "ctp_no_release": 0.3162125,
+  "ctp_no_release_pos": 10,
+  "pal3_vs_user_no_release": 0.6123,
+  "pal5_vs_user_no_release": 0.28045
+ }
+}

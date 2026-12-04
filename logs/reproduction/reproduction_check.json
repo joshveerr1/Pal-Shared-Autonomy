@@ -1,0 +1,21 @@
+{
+ "n_trials": 25600,
+ "U_mismatch": 0,
+ "success_mismatch": 0,
+ "harm_mismatch": 0,
+ "time_mismatch": 0,
+ "misfire_mismatch": 0,
+ "vetoes_mismatch": 0,
+ "overrides_mismatch": 0,
+ "reason_mismatch": 0,
+ "obj_mismatch": 0,
+ "auth_relabelled": {
+  "PAL1": 2712,
+  "PAL3": 3058,
+  "PAL4": 512
+ },
+ "PAL3_minus_PAL0": {
+  "DB2": 1.0067,
+  "DB3": 0.6073
+ }
+}

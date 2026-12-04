@@ -1,0 +1,7 @@
+{
+ "analysis": "revised",
+ "corrected": true,
+ "scoring": "v2",
+ "prep": "train_only",
+ "n_trials": 345600
+}

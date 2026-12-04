@@ -1,0 +1,39 @@
+{
+ "n_files": 31,
+ "clip_max": 0.0013,
+ "pl_max": 5.2,
+ "pl_over_6db": 0,
+ "pl_files_over_6db": [],
+ "grasps_incomplete": [],
+ "lowfreq_max": 2.9,
+ "lowfreq_median": -8.1,
+ "burst_max": 3.247,
+ "burst_files_over_01": [
+  "db2/S10_E2_A1.mat",
+  "db2/S2_E2_A1.mat",
+  "db2/S3_E2_A1.mat",
+  "db2/S5_E2_A1.mat",
+  "db2/S6_E2_A1.mat",
+  "db2/S7_E2_A1.mat",
+  "db2/S8_E2_A1.mat",
+  "db2/S9_E2_A1.mat",
+  "db3/DB3_s10/S10_E2_A1.mat",
+  "db3/DB3_s2/S2_E2_A1.mat",
+  "db3/DB3_s3/S3_E2_A1.mat",
+  "db3/DB3_s5/S5_E2_A1.mat",
+  "db3/DB3_s8/S8_E2_A1.mat",
+  "db3/DB3_s9/S9_E2_A1.mat",
+  "db6/S2_D5_T1.mat",
+  "db6/S3_D4_T1.mat",
+  "db6/S3_D5_T1.mat",
+  "db6/S4_D4_T1.mat",
+  "db6/S4_D5_T1.mat"
+ ],
+ "relabel_agree_min": 59.6,
+ "relabel_agree_mean": 78.47333333333333,
+ "relabel_by_db": {
+  "DB2": 84.14000000000001,
+  "DB3": 85.99,
+  "DB6": 65.28999999999999
+ }
+}

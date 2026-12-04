@@ -1,0 +1,105 @@
+{
+ "round1": {
+  "decision_cells": {
+   "n": 56,
+   "agree": 32,
+   "kappa": 0.4418604651162791
+  },
+  "levels": {
+   "n": 14,
+   "agree": 2,
+   "kappa": 0.134020618556701
+  },
+  "initiate": {
+   "n": 14,
+   "agree": 10
+  },
+  "select": {
+   "n": 14,
+   "agree": 7
+  },
+  "force": {
+   "n": 14,
+   "agree": 10
+  },
+  "release": {
+   "n": 14,
+   "agree": 5
+  },
+  "confusions": {
+   "? vs U": 6,
+   "? vs N/A": 6,
+   "Av vs B": 3,
+   "N/A vs U": 3,
+   "B vs N/A": 3,
+   "A vs B": 2,
+   "U vs U*": 1
+  },
+  "level_disagreements": [
+   {
+    "system": 3,
+    "coder1": "PAL-2",
+    "coder2": "?"
+   },
+   {
+    "system": 4,
+    "coder1": "PAL-2",
+    "coder2": "?"
+   },
+   {
+    "system": 5,
+    "coder1": "PAL-3",
+    "coder2": "?"
+   },
+   {
+    "system": 6,
+    "coder1": "PAL-2",
+    "coder2": "?"
+   },
+   {
+    "system": 7,
+    "coder1": "PAL-2",
+    "coder2": "?"
+   },
+   {
+    "system": 8,
+    "coder1": "PAL-2",
+    "coder2": "?"
+   },
+   {
+    "system": 9,
+    "coder1": "PAL-2",
+    "coder2": "?"
+   },
+   {
+    "system": 10,
+    "coder1": "PAL-3",
+    "coder2": "?"
+   },
+   {
+    "system": 11,
+    "coder1": "PAL-2",
+    "coder2": "N/A"
+   },
+   {
+    "system": 12,
+    "coder1": "PAL-2",
+    "coder2": "N/A"
+   },
+   {
+    "system": 13,
+    "coder1": "PAL-2",
+    "coder2": "?"
+   },
+   {
+    "system": 14,
+    "coder1": "PAL-2",
+    "coder2": "N/A"
+   }
+  ],
+  "unknown_share": {
+   "coder1": 0.30357142857142855,
+   "coder2": 0.30357142857142855
+  }
+ }
+}
